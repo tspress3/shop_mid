@@ -14,13 +14,16 @@ int main()
 	delete[]passArr;
 	delete[]statusArr;
 	delete[]userIdArr;
-
+	delete[]salesArr;
+	delete[]fineArr;
 	if (isStorageCreated)
 	{
 		delete[]idArr;
 		delete[]nameArr;
 		delete[]countArr;
 		delete[]priceArr;
+		delete[]salesArr;
+		delete[]fineArr;
 	}
 
 	return 0;

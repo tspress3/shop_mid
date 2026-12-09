@@ -2,6 +2,8 @@
 
 void Start()
 {
+	srand(time(NULL));
+	std::srand(std::time(nullptr));
 	while (true) //главный цикл программы
 	{
 		if (Login())
